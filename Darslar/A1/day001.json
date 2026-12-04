@@ -1,0 +1,224 @@
+{
+  "day": 1,
+  "level": "A1",
+  "title": "Introducing Yourself",
+  "topic": "Salomlashish va tanishish",
+  "vocabulary": [
+    {
+      "word": "hello",
+      "translation": "salom",
+      "example": "Hello, my name is Ali."
+    },
+    {
+      "word": "goodbye",
+      "translation": "xayr",
+      "example": "Goodbye, see you tomorrow."
+    },
+    {
+      "word": "please",
+      "translation": "iltimos",
+      "example": "Please sit down."
+    },
+    {
+      "word": "thank",
+      "translation": "rahmat aytmoq",
+      "example": "I thank my teacher."
+    },
+    {
+      "word": "sorry",
+      "translation": "kechirasiz",
+      "example": "I am sorry."
+    },
+    {
+      "word": "yes",
+      "translation": "ha",
+      "example": "Yes, I am a student."
+    },
+    {
+      "word": "no",
+      "translation": "yo‘q",
+      "example": "No, I am not tired."
+    },
+    {
+      "word": "name",
+      "translation": "ism",
+      "example": "My name is John."
+    },
+    {
+      "word": "friend",
+      "translation": "do‘st",
+      "example": "He is my friend."
+    },
+    {
+      "word": "family",
+      "translation": "oila",
+      "example": "I love my family."
+    },
+    {
+      "word": "mother",
+      "translation": "ona",
+      "example": "My mother is kind."
+    },
+    {
+      "word": "father",
+      "translation": "ota",
+      "example": "My father is tall."
+    },
+    {
+      "word": "brother",
+      "translation": "aka yoki uka",
+      "example": "I have a brother."
+    },
+    {
+      "word": "sister",
+      "translation": "opa yoki singil",
+      "example": "My sister is happy."
+    },
+    {
+      "word": "boy",
+      "translation": "o‘g‘il bola",
+      "example": "The boy is young."
+    },
+    {
+      "word": "girl",
+      "translation": "qiz bola",
+      "example": "The girl is a student."
+    },
+    {
+      "word": "man",
+      "translation": "erkak",
+      "example": "The man is a teacher."
+    },
+    {
+      "word": "woman",
+      "translation": "ayol",
+      "example": "The woman is a doctor."
+    },
+    {
+      "word": "child",
+      "translation": "bola",
+      "example": "The child is happy."
+    },
+    {
+      "word": "people",
+      "translation": "odamlar",
+      "example": "People are friendly."
+    },
+    {
+      "word": "house",
+      "translation": "uy",
+      "example": "This is my house."
+    },
+    {
+      "word": "home",
+      "translation": "uy, xonadon",
+      "example": "I am at home."
+    },
+    {
+      "word": "school",
+      "translation": "maktab",
+      "example": "I go to school."
+    },
+    {
+      "word": "teacher",
+      "translation": "o‘qituvchi",
+      "example": "My teacher is nice."
+    },
+    {
+      "word": "student",
+      "translation": "o‘quvchi, talaba",
+      "example": "I am a student."
+    },
+    {
+      "word": "book",
+      "translation": "kitob",
+      "example": "This is my book."
+    },
+    {
+      "word": "pen",
+      "translation": "ruchka",
+      "example": "I have a blue pen."
+    },
+    {
+      "word": "water",
+      "translation": "suv",
+      "example": "I drink water."
+    },
+    {
+      "word": "food",
+      "translation": "ovqat",
+      "example": "The food is good."
+    },
+    {
+      "word": "love",
+      "translation": "sevgi, sevmoq",
+      "example": "I love my family."
+    }
+  ],
+  "reading": {
+    "title": "My Family",
+    "text": "Hello! My name is Ali. I am a student. I live with my family. My father is a teacher and my mother is a doctor. I have a brother and a sister. We live in a nice house. I love my family.",
+    "translation": "Salom! Mening ismim Ali. Men talabaman. Men oilam bilan yashayman. Otam o‘qituvchi, onam esa shifokor. Mening akam va singlim bor. Biz chiroyli uyda yashaymiz. Men oilamni yaxshi ko‘raman."
+  },
+  "grammar": {
+    "title": "Subject Pronouns",
+    "explanation": "I — men; You — sen/siz; He — u (erkak); She — u (ayol); It — u (narsa yoki hayvon); We — biz; They — ular. Misol: I am Ali. She is a teacher. They are students."
+  },
+  "speaking": [
+    "What is your name?",
+    "Where are you from?",
+    "Are you a student?",
+    "Tell me about your family."
+  ],
+  "listening": {
+    "instruction": "Reading matnini American English talaffuzida tinglash uchun keyingi audio bosqichida ovoz qo‘shiladi.",
+    "text": "Hello! My name is Ali. I am a student. I live with my family. My father is a teacher and my mother is a doctor. I have a brother and a sister. We live in a nice house. I love my family."
+  },
+  "quiz": [
+    {
+      "q": "What does 'hello' mean?",
+      "options": [
+        "Xayr",
+        "Salom",
+        "Rahmat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does 'mother' mean?",
+      "options": [
+        "Ota",
+        "Opa",
+        "Ona"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Choose the correct pronoun: Ali is a boy. ___ is happy.",
+      "options": [
+        "She",
+        "He",
+        "They"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does 'school' mean?",
+      "options": [
+        "Maktab",
+        "Uy",
+        "Kitob"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does 'water' mean?",
+      "options": [
+        "Ovqat",
+        "Suv",
+        "Non"
+      ],
+      "answer": 1
+    }
+  ]
+}

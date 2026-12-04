@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English365 — 365 kunlik ingliz tili kursi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <div class="logo">🌍 English<span>365</span></div>
+
+        <div class="profile">
+            <div class="avatar">👨‍🎓</div>
+            <div>
+                <h3>My Learning</h3>
+                <p>English student</p>
+            </div>
+        </div>
+
+        <nav>
+            <a class="active" href="#">🏠 Bosh sahifa</a>
+            <a href="#courses">📚 Kurslar</a>
+            <a href="#daily">🎯 Bugungi dars</a>
+            <a href="#progress">📊 Natijalar</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="streak">🔥 <span id="sidebarStreak">0</span> kunlik ketma-ketlik</div>
+            <p>Har kuni oz-ozdan, katta natijaga!</p>
+        </div>
+    </aside>
+
+    <main class="main" id="homePage">
+
+        <header class="topbar">
+            <div>
+                <p class="greeting">ASSALOMU ALAYKUM 👋</p>
+                <h1>Ingliz tilini bugun ham o‘rganamiz!</h1>
+            </div>
+            <div class="top-actions">
+                <span>🔥 <span id="topStreak">0</span></span>
+                <span>⭐ <span id="topXP">0</span> XP</span>
+                <div class="small-avatar">👨‍🎓</div>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tag">365 KUNLIK INGLIZ TILI KURSI</span>
+                <h2>Bugun boshlang.<br>Kelajagingizni o‘zgartiring!</h2>
+                <p>A1 dan C1 darajagacha. Har kuni 30 ta yangi so‘z, reading, listening, speaking va grammar.</p>
+                <a href="#courses" class="hero-button">Kursni boshlash →</a>
+            </div>
+            <div class="hero-art">🚀</div>
+            <div class="hero-circle"></div>
+        </section>
+
+        <section class="stats" id="progress">
+            <div class="stat-card purple">
+                <span>📅</span>
+                <p>O‘rganilgan kunlar</p>
+                <h2 id="completedDays">0 / 365</h2>
+            </div>
+            <div class="stat-card blue">
+                <span>📚</span>
+                <p>O‘rganilgan so‘zlar</p>
+                <h2 id="learnedWords">0</h2>
+            </div>
+            <div class="stat-card green">
+                <span>🎯</span>
+                <p>Umumiy natija</p>
+                <h2 id="totalXP">0 XP</h2>
+            </div>
+            <div class="stat-card orange">
+                <span>🔥</span>
+                <p>Ketma-ket kunlar</p>
+                <h2 id="streak">0 kun</h2>
+            </div>
+        </section>
+
+        <section class="section" id="daily">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">DAVOM ETAMIZ</p>
+                    <h2>Bugungi dars</h2>
+                </div>
+                <span class="day-label">DAY 001</span>
+            </div>
+
+            <div class="lesson-card">
+                <div class="lesson-icon">🎓</div>
+                <div class="lesson-info">
+                    <span>A1 · BEGINNER</span>
+                    <h3>My First English Lesson</h3>
+                    <p>Ingliz tilidagi ilk qadamingizni qo‘ying.</p>
+                </div>
+                <button onclick="startLesson(1)">Darsni boshlash →</button>
+            </div>
+        </section>
+
+        <section class="section" id="courses">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">SIZNING YO‘LINGIZ</p>
+                    <h2>O‘quv darajalari</h2>
+                </div>
+                <span class="all-open">🔓 Barchasi ochiq</span>
+            </div>
+
+            <div class="courses">
+                <div class="course-card a1">
+                    <span>🌱</span>
+                    <h3>A1</h3>
+                    <p>Beginner</p>
+                    <small>1–60-kunlar</small>
+                    <div class="course-progress"><i></i></div>
+                    <button onclick="openLevel('A1')">Boshlash →</button>
+                </div>
+
+                <div class="course-card a2">
+                    <span>🌿</span>
+                    <h3>A2</h3>
+                    <p>Elementary</p>
+                    <small>61–120-kunlar</small>
+                    <div class="course-progress"><i></i></div>
+                    <button onclick="openLevel('A2')">Boshlash →</button>
+                </div>
+
+                <div class="course-card b1">
+                    <span>🌳</span>
+                    <h3>B1</h3>
+                    <p>Intermediate</p>
+                    <small>121–180-kunlar</small>
+                    <div class="course-progress"><i></i></div>
+                    <button onclick="openLevel('B1')">Boshlash →</button>
+                </div>
+
+                <div class="course-card b2">
+                    <span>🚀</span>
+                    <h3>B2</h3>
+                    <p>Upper Intermediate</p>
+                    <small>181–240-kunlar</small>
+                    <div class="course-progress"><i></i></div>
+                    <button onclick="openLevel('B2')">Boshlash →</button>
+                </div>
+
+                <div class="course-card c1">
+                    <span>👑</span>
+                    <h3>C1</h3>
+                    <p>Advanced</p>
+                    <small>241–365-kunlar</small>
+                    <div class="course-progress"><i></i></div>
+                    <button onclick="openLevel('C1')">Boshlash →</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="logo">🌍 English<span>365</span></div>
+            <p>365 kun. 10 950 ta yangi so‘z. Yangi imkoniyatlar.</p>
+        </footer>
+
+    </main>
+
+    <!-- Darslar shu joyda ochiladi -->
+    <main class="main" id="lessonContainer" style="display:none;"></main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
